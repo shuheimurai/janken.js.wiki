@@ -1,4 +1,3 @@
 Welcome to the janken.js wiki!
 
-##じゃんけんゲーム
-###url-> 
+[じゃんけんゲーム](https://shyims.github.io/jankenpage/)
